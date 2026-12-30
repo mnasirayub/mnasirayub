@@ -7,9 +7,9 @@
 
 ### Hi, I'm Nasir.
 
-I'm a senior software engineer in Lahore, Pakistan. For seven years I've built web and mobile products with Angular, TypeScript, NestJS and Ionic: real-time chat, CRMs, fleet tools and, more recently, AI features.
+I'm a Senior Software Engineer in Lahore, Pakistan. For 8 years I've built web and mobile products with Angular, TypeScript, NestJS and Ionic: real-time chat, CRMs, fleet tools and, more recently, AI features.
 
-At PULSE Innovations I work on Angular and Ionic apps that run in browsers, on phones, on smart boards and on touch panels. In my own time I make small tools: a mascot that watches your cursor, a clipboard that forgets, a battery monitor and a watch-face studio.
+I work on Angular and Ionic apps that run in browsers, on phones, on smart boards and on touch panels. In my own time I make small tools: a mascot that watches your cursor, a clipboard that forgets, a battery monitor and a watch-face studio.
 
 **[Portfolio](https://mnasirayub.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/muhammad-nasir-ayub)** &nbsp;·&nbsp; **[Email](mailto:mnasirayyub@gmail.com)** &nbsp;·&nbsp; **[npm](https://www.npmjs.com/package/peek-mascot)**
 
