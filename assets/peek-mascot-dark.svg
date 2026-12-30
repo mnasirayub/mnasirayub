@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>A small TV-shaped mascot whose eyes follow a moving cursor. It jumps when the cursor pokes it.</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.blink{animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.ptr{transform:translate(140px,96px);animation:ptr 8s ease-in-out infinite}
+@keyframes ptr{0%,100%{transform:translate(140px,96px)}20%{transform:translate(500px,84px)}40%{transform:translate(540px,232px)}52%{transform:translate(402px,176px)}55%{transform:translate(388px,176px)}58%{transform:translate(402px,176px)}80%{transform:translate(150px,236px)}}
+.eyes{transform:translate(-6px,-4px);animation:look 8s ease-in-out infinite}
+@keyframes look{0%,100%{transform:translate(-6px,-4px)}20%{transform:translate(7px,-4px)}40%{transform:translate(7px,4px)}52%,58%{transform:translate(7px,0)}80%{transform:translate(-6px,4px)}}
+.hop{animation:hop 8s infinite}
+@keyframes hop{0%,55%,62%,66%,100%{transform:translateY(0)}58%{transform:translateY(-18px)}64%{transform:translateY(-6px)}}
+.bang{opacity:0;animation:bang 8s infinite}
+@keyframes bang{0%,55%,72%,100%{opacity:0}57%,67%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".75" y=".75" width="638.5" height="318.5" rx="16" fill="#1c1e19" stroke="#36392f" stroke-width="1.5"/>
+
+<g transform="translate(320 168) scale(1.2)"><g class="hop"><g stroke-linecap="round">
+<path d="M-14 -44L-30 -70M10 -44L30 -72" stroke="#c6fa5f" stroke-width="3.5" fill="none"/>
+<circle cx="-30" cy="-70" r="4.5" fill="#c6fa5f"/><circle cx="30" cy="-72" r="4.5" fill="#c6fa5f"/>
+<rect x="-36" y="44" width="20" height="12" rx="4" fill="#c6fa5f"/><rect x="16" y="44" width="20" height="12" rx="4" fill="#c6fa5f"/>
+<rect x="-58" y="-44" width="116" height="92" rx="20" fill="#c6fa5f" stroke="none" stroke-width="2.5"/>
+<rect x="-46" y="-32" width="74" height="68" rx="12" fill="#11130f"/>
+<circle cx="43" cy="-18" r="6" fill="#11130f"/><circle cx="43" cy="2" r="6" fill="#11130f"/>
+<path d="M37 20h12M37 28h12" stroke="#11130f" stroke-width="3"/>
+<g class="eyes">
+<g transform="translate(-23 2)"><rect class="blink" x="-5.5" y="-11" width="11" height="22" rx="5.5" fill="#f1f2e9"/></g>
+<g transform="translate(5 2)"><rect class="blink" x="-5.5" y="-11" width="11" height="22" rx="5.5" fill="#f1f2e9"/></g>
+</g>
+</g></g></g>
+<text class="bang" x="408" y="92" font-size="40" font-weight="700" fill="#c6fa5f">!</text>
+<g class="ptr"><path d="M0 0v22l6-5.5 4.5 10 4-1.8-4.5-10H18z" fill="#f1f2e9" stroke="#1c1e19" stroke-width="2" stroke-linejoin="round"/></g>
+<text class="m" x="36" y="292" font-size="17" fill="#a5a99d">&lt;peek-mascot character="tv"&gt;</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 170" width="1280" height="170" role="img">
+<title>Always building. A mascot peeks over the line.</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.blink{animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.peek{animation:peek 10s ease-in-out infinite}
+@keyframes peek{0%,6%,96%,100%{transform:translateY(72px)}14%,88%{transform:translateY(0)}}
+.eyes{animation:look 10s ease-in-out infinite}
+@keyframes look{0%,22%,82%,100%{transform:translate(0,0)}30%,58%{transform:translate(-7px,0)}66%,76%{transform:translate(6px,-3px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<defs><clipPath id="above"><rect width="1280" height="127"/></clipPath></defs>
+<text x="0" y="100" font-size="46" font-weight="700" letter-spacing="-1.2" fill="#f1f2e9">Always building<tspan fill="#c6fa5f">.</tspan></text>
+<g clip-path="url(#above)"><g transform="translate(1150 106)"><g class="peek"><g stroke-linecap="round">
+<path d="M-14 -44L-30 -70M10 -44L30 -72" stroke="#c6fa5f" stroke-width="3.5" fill="none"/>
+<circle cx="-30" cy="-70" r="4.5" fill="#c6fa5f"/><circle cx="30" cy="-72" r="4.5" fill="#c6fa5f"/>
+<rect x="-36" y="44" width="20" height="12" rx="4" fill="#c6fa5f"/><rect x="16" y="44" width="20" height="12" rx="4" fill="#c6fa5f"/>
+<rect x="-58" y="-44" width="116" height="92" rx="20" fill="#c6fa5f" stroke="none" stroke-width="2.5"/>
+<rect x="-46" y="-32" width="74" height="68" rx="12" fill="#11130f"/>
+<circle cx="43" cy="-18" r="6" fill="#11130f"/><circle cx="43" cy="2" r="6" fill="#11130f"/>
+<path d="M37 20h12M37 28h12" stroke="#11130f" stroke-width="3"/>
+<g class="eyes">
+<g transform="translate(-23 2)"><rect class="blink" x="-5.5" y="-11" width="11" height="22" rx="5.5" fill="#f1f2e9"/></g>
+<g transform="translate(5 2)"><rect class="blink" x="-5.5" y="-11" width="11" height="22" rx="5.5" fill="#f1f2e9"/></g>
+</g>
+</g></g></g></g>
+<path d="M0 128H1280" stroke="#36392f" stroke-width="2"/>
+<text class="m" x="1" y="156" font-size="12" letter-spacing="1.5" fill="#a5a99d">MNA  ·  LAHORE, PK  ·  31.5204° N  74.3587° E</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img">
+<title>A mascot beside a short list of copied items. New copies arrive at the top and the oldest fade out at the bottom.</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.blink{animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.feed{animation:feed 9s cubic-bezier(.3,.8,.3,1) infinite}
+@keyframes feed{0%{transform:translateY(0)}7%,33.3%{transform:translateY(52px)}40.3%,66.6%{transform:translateY(104px)}73.6%,100%{transform:translateY(156px)}}
+.eyes{transform:translate(7px,-2px);animation:look 9s infinite}
+@keyframes look{0%,7%,33.3%,40.3%,66.6%,73.6%,100%{transform:translate(7px,-2px)}3%,36.6%,70%{transform:translate(7px,-6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x=".75" y=".75" width="638.5" height="318.5" rx="16" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/>
+
+<defs>
+<clipPath id="win"><rect x="258" y="44" width="344" height="216"/></clipPath>
+<linearGradient id="fd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+</defs>
+<g transform="translate(138 158)"><g stroke-linecap="round">
+<path d="M-14 -44L-30 -70M10 -44L30 -72" stroke="#17200f" stroke-width="3.5" fill="none"/>
+<circle cx="-30" cy="-70" r="4.5" fill="#17200f"/><circle cx="30" cy="-72" r="4.5" fill="#17200f"/>
+<rect x="-36" y="44" width="20" height="12" rx="4" fill="#17200f"/><rect x="16" y="44" width="20" height="12" rx="4" fill="#17200f"/>
+<rect x="-58" y="-44" width="116" height="92" rx="20" fill="#c6fa5f" stroke="#17200f" stroke-width="2.5"/>
+<rect x="-46" y="-32" width="74" height="68" rx="12" fill="#11130f"/>
+<circle cx="43" cy="-18" r="6" fill="#11130f"/><circle cx="43" cy="2" r="6" fill="#11130f"/>
+<path d="M37 20h12M37 28h12" stroke="#11130f" stroke-width="3"/>
+<g class="eyes">
+<g transform="translate(-23 2)"><rect class="blink" x="-5.5" y="-11" width="11" height="22" rx="5.5" fill="#f1f2e9"/></g>
+<g transform="translate(5 2)"><rect class="blink" x="-5.5" y="-11" width="11" height="22" rx="5.5" fill="#f1f2e9"/></g>
+</g>
+</g></g>
+<g clip-path="url(#win)"><g class="feed"><rect x="264" y="-108" width="332" height="44" rx="10" fill="#f4f5ec" stroke="#d3d7c4" stroke-width="1.5"/>
+<rect x="274" y="-100" width="28" height="28" rx="7" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/><text class="m" x="288" y="-80.5" font-size="15" font-weight="700" text-anchor="middle" fill="#5f6554">T</text>
+<path d="M316 -91h170" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M316 -79h90" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+<rect x="264" y="-56" width="332" height="44" rx="10" fill="#f4f5ec" stroke="#d3d7c4" stroke-width="1.5"/>
+<rect x="274" y="-48" width="28" height="28" rx="7" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/><path d="M280 -27l6-8 4 5 3-3 4 6z" fill="#5f6554"/><circle cx="294" cy="-39" r="2.4" fill="#5f6554"/>
+<path d="M316 -39h120" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M316 -27h70" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+<rect x="264" y="-4" width="332" height="44" rx="10" fill="#f4f5ec" stroke="#d3d7c4" stroke-width="1.5"/>
+<rect x="274" y="4" width="28" height="28" rx="7" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/><path d="M283 10h7l4 4v12h-11z" fill="none" stroke="#5f6554" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M316 13h200" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M316 25h120" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+<rect x="264" y="48" width="332" height="44" rx="10" fill="#f4f5ec" stroke="#d3d7c4" stroke-width="1.5"/>
+<rect x="274" y="56" width="28" height="28" rx="7" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/><text class="m" x="288" y="75.5" font-size="15" font-weight="700" text-anchor="middle" fill="#5f6554">T</text>
+<path d="M316 65h170" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M316 77h90" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+<rect x="264" y="100" width="332" height="44" rx="10" fill="#f4f5ec" stroke="#d3d7c4" stroke-width="1.5"/>
+<rect x="274" y="108" width="28" height="28" rx="7" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/><path d="M280 129l6-8 4 5 3-3 4 6z" fill="#5f6554"/><circle cx="294" cy="117" r="2.4" fill="#5f6554"/>
+<path d="M316 117h120" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M316 129h70" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+<rect x="264" y="152" width="332" height="44" rx="10" fill="#f4f5ec" stroke="#d3d7c4" stroke-width="1.5"/>
+<rect x="274" y="160" width="28" height="28" rx="7" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/><path d="M283 166h7l4 4v12h-11z" fill="none" stroke="#5f6554" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M316 169h200" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M316 181h120" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+<rect x="264" y="204" width="332" height="44" rx="10" fill="#f4f5ec" stroke="#d3d7c4" stroke-width="1.5"/>
+<rect x="274" y="212" width="28" height="28" rx="7" fill="#ffffff" stroke="#d3d7c4" stroke-width="1.5"/><text class="m" x="288" y="231.5" font-size="15" font-weight="700" text-anchor="middle" fill="#5f6554">T</text>
+<path d="M316 221h170" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<path d="M316 233h90" stroke="#5f6554" stroke-width="5" stroke-linecap="round" opacity=".3"/></g></g>
+<rect x="258" y="196" width="344" height="66" fill="url(#fd)"/>
+<rect x="264" y="48" width="332" height="44" rx="10" fill="none" stroke="#4d6a14" stroke-width="2"/>
+<text class="m" x="36" y="292" font-size="17" fill="#5f6554">15 copies · 0 on disk</text>
+</svg>
